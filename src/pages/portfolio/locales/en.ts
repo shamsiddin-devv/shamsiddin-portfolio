@@ -1,0 +1,177 @@
+import type { Content } from "../types";
+import { SKILLS, SKILL_COUNT } from "../skills";
+
+const en: Content = {
+  meta: {
+    title: "Shamsiddin Xamrokulov — Backend Developer",
+    description:
+      "Shamsiddin Xamrokulov — a backend developer. Projects: LexiMind, Deal Alert, WorkUz and MeduzaAI, plus skills and contact details.",
+  },
+  nav: { work: "Work", about: "About", stack: "Skills", contact: "Contact", resume: "Resume" },
+  hero: {
+    eyebrow: "Backend Developer · API",
+    role: "Backend developer",
+    bio: "I work with APIs, databases and architecture that holds up. What I enjoy is the road from an idea to a product that actually runs: simple code, a structure anyone can read, and a real user in mind.",
+    ctaWork: "View projects",
+    ctaContact: "Get in touch",
+    status: "Open for new projects",
+    scroll: "Scroll down",
+    codeCaption: "today · my desk",
+    marqueeLabel: "Tools I work with",
+  },
+  stats: [
+    { value: "24h", label: "Typical response time" },
+    { value: String(SKILL_COUNT), label: "Technologies and tools" },
+    { value: "3", label: "Languages: Uzbek · Russian · English" },
+    { value: "100%", label: "Ownership and deadlines" },
+  ],
+  work: {
+    label: "Selected work",
+    title: "Projects",
+    subtitle: "Each one started from a real problem. The focus is on backend, API and product logic.",
+    viewLabel: "Code (GitHub)",
+    liveLabel: "Open site",
+    stackLabel: "Stack",
+    featuredLabel: "Featured project",
+    allLabel: "More work",
+    githubCta: "All work on GitHub",
+    moreNote: "Every project started from a real problem. New experiments and open code continue on GitHub.",
+    items: [
+      {
+        id: "leximind",
+        index: "01",
+        name: "LexiMind",
+        url: "https://leximind-web.onrender.com/",
+        tagline: "An English learning platform built on flashcards and games",
+        description:
+          "Learners memorise words with flashcards, reinforce them in game mode, and practise on a personal spaced-repetition schedule. The goal is steady vocabulary growth through short daily sessions.",
+        stack: ["Node.js", "PostgreSQL", "REST API"],
+      },
+      {
+        id: "dealalert",
+        index: "02",
+        name: "Deal Alert",
+        url: "https://deal-alert-web.onrender.com",
+        tagline: "A price tracking service for online stores",
+        description:
+          "It watches product prices across online stores in Uzbekistan and sends a notification once the price drops to your target. The user adds a product link and the system keeps checking the price.",
+        stack: ["Node.js", "PostgreSQL", "Cron jobs", "Telegram Bot API"],
+      },
+      {
+        id: "workuz",
+        index: "03",
+        name: "WorkUz",
+        url: "https://workuz-frontend.onrender.com",
+        tagline: "An API for job postings and applications",
+        description:
+          "An API where companies publish vacancies and job seekers apply with a resume. Role-based permissions, application statuses and search filters make up the core of the system.",
+        stack: ["REST API", "JWT", "PostgreSQL", "Swagger"],
+      },
+      {
+        id: "meduzaai",
+        index: "04",
+        name: "MeduzaAI",
+        url: "",
+        tagline: "Collecting patient complaints before the appointment",
+        description:
+          "When a patient books an appointment, AI gathers their complaint and history so the doctor walks in with context ready. Queue and time management are handled in the same system.",
+        stack: ["Node.js", "AI integration", "PostgreSQL", "REST API"],
+      },
+    ],
+  },
+  about: {
+    label: "About",
+    title: "From the problem to a solution that runs",
+    paragraphs: [
+      "My interest in programming started with practical problems: tracking prices, finding work, learning a language — I wrote a solution for each and use them myself.",
+      "Backend is what I enjoy most: how data is stored, how queries work, and how a system behaves under load are the questions I keep chasing.",
+      "Right now my goal is to build experience on projects with real users, clean code and clear documentation. That is why every project starts with a solid working core, then the comfort on top.",
+    ],
+    facts: [
+      { label: "Focus", value: "Backend · API" },
+      { label: "Main language", value: "TypeScript / Node.js" },
+      { label: "Database", value: "PostgreSQL" },
+      { label: "Languages", value: "Uzbek · Russian · English" },
+      { label: "Status", value: "Open to projects" },
+    ],
+    imageAlt: "A tidy desk with a laptop, notebook and coffee — a developer workspace",
+    badge: "In code every day",
+  },
+  stack: {
+    label: "Skills",
+    title: "Technologies and tools",
+    subtitle: "My main focus is backend development.",
+    groups: [
+      { title: "Backend and API", items: SKILLS.backend },
+      { title: "Databases and ORM", items: SKILLS.data },
+      { title: "Frontend", items: SKILLS.frontend },
+      { title: "Tools and integrations", items: SKILLS.tools },
+    ],
+  },
+  process: {
+    label: "How I work",
+    title: "From idea to product — four steps",
+    items: [
+      { title: "Clarify the problem", text: "We define who it is for and what problem it solves. I put the requirements in writing." },
+      { title: "Architecture and schema", text: "I plan the database schema, API endpoints and permission model up front." },
+      { title: "Code and checks", text: "I build in small steps and test every endpoint by hand, so mistakes surface early." },
+      { title: "Handover", text: "I deliver with documentation, a setup guide and a plan for the next steps." },
+    ],
+  },
+  statement: {
+    label: "Approach",
+    line: "Simple code. Clear architecture. A result that runs.",
+    note: "In every project I build a reliable core first, then add the comfort on top. Stable work comes before visual polish.",
+  },
+  contact: {
+    label: "Contact",
+    title: "Let's talk",
+    subtitle: "Write about a project, a collaboration or just a question — I usually reply within a day.",
+    emailLabel: "Email",
+    phoneLabel: "Phone",
+    socialLabel: "Social",
+    telegramChannelLabel: "Telegram channel",
+    formTitle: "Send a message",
+    nameLabel: "Your name",
+    namePlaceholder: "e.g. Aziz",
+    emailPlaceholder: "you@example.com",
+    messageLabel: "Message",
+    messagePlaceholder: "A few words about the project or your question...",
+    submit: "Send message",
+    note: "Your message lands straight in my inbox.",
+    success: "Thank you! Your message is sent — I'll reply soon.",
+    error: "Something went wrong while sending. Please try again.",
+    limit: "Up to 500 characters",
+  },
+  footer: {
+    tagline: "A backend developer. I turn ideas into products that run.",
+    rights: "All rights reserved.",
+    top: "Back to top",
+    made: "In three languages: Uzbek, Russian, English",
+  },
+  resume: {
+    button: "Resume",
+    title: "Open my resume",
+    subtitle: "Choose the resume language.",
+    close: "Close",
+    formatTitle: "Choose a format",
+    formatSubtitle: "The resume opens in a new browser tab.",
+    openWeb: "Open web version",
+    openPdf: "Open PDF",
+    back: "Back to languages",
+    options: [
+      { code: "UZ", lang: "uz", label: "O'zbekcha", note: "PDF · 1 page" },
+      { code: "RU", lang: "ru", label: "Русский", note: "PDF · 1 page" },
+      { code: "EN", lang: "en", label: "English", note: "PDF · 1 page" },
+    ],
+  },
+  resumePage: {
+    title: "Resume",
+    download: "Download as PDF",
+    back: "Back to portfolio",
+    loading: "Loading the resume…",
+    error: "The resume could not be displayed. Use the button above to download the PDF.",
+  },
+};
+
+export default en;

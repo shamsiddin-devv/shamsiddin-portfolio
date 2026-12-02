@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shamsiddin Xamrokulov — Backend dasturchi</title>
+    <meta
+      name="description"
+      content="Shamsiddin Xamrokulov — backend dasturchi. LexiMind, Deal Alert, WorkUz va MeduzaAI loyihalari, texnologiyalar, aloqa va uch tilli resume."
+    />
+    <meta name="keywords" content="Shamsiddin Xamrokulov, backend dasturchi, backend dasturchi, Node.js, PostgreSQL, portfolio, resume" />
+    <meta name="author" content="Shamsiddin Xamrokulov" />
+    <meta name="theme-color" content="#fafafa" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (() => {
+        let preference;
+        try {
+          preference = localStorage.getItem("shamsiddin-portfolio-theme");
+        } catch {}
+        const override = preference === "light" || preference === "dark" ? preference : null;
+        const isResume = /\/resume\/[^/]+\/*$/i.test(location.pathname);
+        const scheme = isResume ? "light" : override ?? "light dark";
+        const dark = scheme === "dark" || (scheme === "light dark" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+        document.querySelector('meta[name="color-scheme"]').content = scheme;
+        document.querySelector('meta[name="theme-color"]').content = dark ? "#18181b" : "#fafafa";
+      })();
+    </script>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shamsiddin Xamrokulov — Backend dasturchi" />
+    <meta
+      property="og:description"
+      content="Backend dasturchi. To'rt loyiha, ishlatilgan texnologiyalar va aloqa ma'lumotlari bir sahifada."
+    />
+    <meta property="og:locale" content="uz_UZ" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.5.0/remixicon.min.css" />
+    <script type="module" src="/src/main.tsx"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

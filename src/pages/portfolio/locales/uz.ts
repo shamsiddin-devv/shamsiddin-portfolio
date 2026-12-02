@@ -1,0 +1,177 @@
+import type { Content } from "../types";
+import { SKILLS, SKILL_COUNT } from "../skills";
+
+const uz: Content = {
+  meta: {
+    title: "Shamsiddin Xamrokulov — Backend dasturchi",
+    description:
+      "Shamsiddin Xamrokulov — backend dasturchi. LexiMind, Deal Alert, WorkUz va MeduzaAI loyihalari, texnologiyalar va aloqa ma'lumotlari.",
+  },
+  nav: { work: "Loyihalar", about: "Men haqimda", stack: "Ko'nikmalar", contact: "Aloqa", resume: "Resume" },
+  hero: {
+    eyebrow: "Backend dasturchi · API",
+    role: "Backend dasturchi",
+    bio: "API, ma'lumotlar bazasi va barqaror arxitektura bilan ishlayman. G'oyani olib, uni ishlaydigan mahsulotga aylantirishgacha bo'lgan yo'l menga qiziq: sodda kod, tushunarli tuzilma va real foydalanuvchi uchun qulaylik.",
+    ctaWork: "Loyihalarni ko'rish",
+    ctaContact: "Bog'lanish",
+    status: "Yangi loyihalar uchun ochiq",
+    scroll: "Pastga suring",
+    codeCaption: "bugungi kun · ish stolim",
+    marqueeLabel: "Ishlaydigan texnologiyalar",
+  },
+  stats: [
+    { value: "24h", label: "Javob berish vaqti" },
+    { value: String(SKILL_COUNT), label: "Texnologiya va vositalar" },
+    { value: "3", label: "Til: o'zbek · rus · ingliz" },
+    { value: "100%", label: "Mas'uliyat va muddat" },
+  ],
+  work: {
+    label: "Tanlangan ishlar",
+    title: "Loyihalar",
+    subtitle: "Har biri aniq bir muammodan tug'ilgan. Backend, API va mahsulot mantiqiga e'tibor berilgan.",
+    viewLabel: "Kod (GitHub)",
+    liveLabel: "Saytni ochish",
+    stackLabel: "Ishlatilgan texnologiyalar",
+    featuredLabel: "Asosiy loyiha",
+    allLabel: "Boshqa ishlar",
+    githubCta: "GitHub'da barcha ishlar",
+    moreNote: "Har bir loyiha real muammodan tug'ilgan. Yangi tajribalar va ochiq kodli ishlar GitHub'da davom etadi.",
+    items: [
+      {
+        id: "leximind",
+        index: "01",
+        name: "LexiMind",
+        url: "https://leximind-web.onrender.com/",
+        tagline: "Ingliz tilini kartochkalar va o'yinlar bilan o'rgatuvchi platforma",
+        description:
+          "Foydalanuvchi so'zlarni kartochkalar orqali yodlaydi, o'yin rejimida mustahkamlaydi va shaxsiy takrorlash jadvali bo'yicha mashq qiladi. Maqsad — kundalik qisqa mashqlar orqali lug'at boyligini oshirish.",
+        stack: ["Node.js", "PostgreSQL", "REST API"],
+      },
+      {
+        id: "dealalert",
+        index: "02",
+        name: "Deal Alert",
+        url: "https://deal-alert-web.onrender.com",
+        tagline: "Onlayn do'konlardagi narxlarni kuzatuvchi xizmat",
+        description:
+          "O'zbekiston onlayn do'konlaridagi mahsulot narxini kuzatib boradi va narx siz belgilagan chegaraga tushganda xabar yuboradi. Foydalanuvchi mahsulot havolasini qo'shadi, tizim esa narxni muntazam tekshiradi.",
+        stack: ["Node.js", "PostgreSQL", "Cron jobs", "Telegram Bot API"],
+      },
+      {
+        id: "workuz",
+        index: "03",
+        name: "WorkUz",
+        url: "https://workuz-frontend.onrender.com",
+        tagline: "Vakansiyalar va arizalar uchun API",
+        description:
+          "Kompaniyalar vakansiya e'lon qiladigan, ish izlovchilar esa rezyume bilan ariza topshiradigan API. Rollar bo'yicha ruxsatlar, arizalar holati va qidiruv filtrlari tizimning asosiy qismini tashkil qiladi.",
+        stack: ["REST API", "JWT", "PostgreSQL", "Swagger"],
+      },
+      {
+        id: "meduzaai",
+        index: "04",
+        name: "MeduzaAI",
+        url: "",
+        tagline: "Qabuldan oldin bemor shikoyatini yig'uvchi platforma",
+        description:
+          "Bemor navbatga yozilganda AI yordamida shikoyati va kasallik tarixi yig'iladi, shifokor esa tayyor ma'lumot bilan qabulga kirishadi. Navbat va vaqt boshqaruvi ham shu tizimda hal qilinadi.",
+        stack: ["Node.js", "AI integration", "PostgreSQL", "REST API"],
+      },
+    ],
+  },
+  about: {
+    label: "Men haqimda",
+    title: "Muammodan boshlab, ishlaydigan yechimgacha",
+    paragraphs: [
+      "Dasturlashga qiziqishim amaliy muammolardan boshlandi: narxlar o'zgarishini kuzatish, ish topish yoki til o'rganish — har biri uchun o'zim ishlatadigan yechim yozdim.",
+      "Backend tomoni menga ko'proq yoqadi: ma'lumot qanday saqlanadi, so'rovlar qanday ishlaydi va tizim yuklama ostida qanday tutadi — shu savollarga javob izlayman.",
+      "Hozir asosiy maqsadim — real foydalanuvchi bilan ishlaydigan, toza kod va aniq hujjatlashtirilgan loyihalar ustida tajriba to'plash. Shuning uchun har bir loyihada avval ishlaydigan poydevor, keyin qulaylik haqida o'ylayman.",
+    ],
+    facts: [
+      { label: "Yo'nalish", value: "Backend · API" },
+      { label: "Asosiy til", value: "TypeScript / Node.js" },
+      { label: "Ma'lumotlar bazasi", value: "PostgreSQL" },
+      { label: "Tillar", value: "O'zbek · Rus · Ingliz" },
+      { label: "Holat", value: "Loyihalarga ochiq" },
+    ],
+    imageAlt: "Ish stoli: noutbuk, daftar va kofe — dasturchi ish muhiti",
+    badge: "Har kuni kod bilan",
+  },
+  stack: {
+    label: "Ko'nikmalar",
+    title: "Texnologiyalar va vositalar",
+    subtitle: "Asosiy yo'nalishim — backend.",
+    groups: [
+      { title: "Backend va API", items: SKILLS.backend },
+      { title: "Ma'lumotlar bazasi va ORM", items: SKILLS.data },
+      { title: "Frontend", items: SKILLS.frontend },
+      { title: "Vositalar va integratsiyalar", items: SKILLS.tools },
+    ],
+  },
+  process: {
+    label: "Qanday ishlayman",
+    title: "G'oyadan mahsulotgacha — to'rt qadam",
+    items: [
+      { title: "Muammoni aniqlashtirish", text: "Kim uchun va qanday muammo hal qilinishini aniqlaymiz. Talablarni yozma ravishda kelishib olaman." },
+      { title: "Arxitektura va sxema", text: "Ma'lumotlar bazasi sxemasi, API endpointlar va ruxsatlar tizimini oldindan rejalashtiraman." },
+      { title: "Kod va tekshiruv", text: "Kichik qadamlar bilan yozaman, har bir endpointni qo'lda tekshiraman va xatolarni erta topaman." },
+      { title: "Topshirish", text: "Hujjat, o'rnatish yo'riqnomasi va keyingi qadamlar rejasi bilan topshiraman." },
+    ],
+  },
+  statement: {
+    label: "Yondashuv",
+    line: "Sodda kod. Tushunarli arxitektura. Ishlaydigan natija.",
+    note: "Har bir loyihada avval ishonchli poydevor quraman — keyin ustiga qulaylik qo'shaman. Chiroyli ko'rinish emas, barqaror ishlash birinchi o'rinda.",
+  },
+  contact: {
+    label: "Aloqa",
+    title: "Keling, gaplashamiz",
+    subtitle: "Loyiha, hamkorlik yoki oddiy savol bo'lsa ham yozing — odatda bir kun ichida javob beraman.",
+    emailLabel: "Email",
+    phoneLabel: "Telefon",
+    socialLabel: "Ijtimoiy tarmoqlar",
+    telegramChannelLabel: "Telegram kanal",
+    formTitle: "Xabar qoldiring",
+    nameLabel: "Ismingiz",
+    namePlaceholder: "Masalan: Aziz",
+    emailPlaceholder: "siz@misol.com",
+    messageLabel: "Xabar",
+    messagePlaceholder: "Loyiha yoki savolingiz haqida qisqacha...",
+    submit: "Xabar yuborish",
+    note: "Xabar to'g'ridan-to'g'ri mening emailimga tushadi.",
+    success: "Rahmat! Xabaringiz yuborildi, tez orada javob beraman.",
+    error: "Yuborishda xatolik yuz berdi. Iltimos, qayta urinib ko'ring.",
+    limit: "500 belgigacha",
+  },
+  footer: {
+    tagline: "Backend dasturchi. G'oyani ishlaydigan mahsulotga aylantiraman.",
+    rights: "Barcha huquqlar himoyalangan.",
+    top: "Yuqoriga",
+    made: "Uch tilda: o'zbek, rus, ingliz",
+  },
+  resume: {
+    button: "Resume",
+    title: "Rezyumeni ochish",
+    subtitle: "Rezyume tilini tanlang.",
+    close: "Yopish",
+    formatTitle: "Formatni tanlang",
+    formatSubtitle: "Rezyume brauzerning yangi varag'ida ochiladi.",
+    openWeb: "Webda ochish",
+    openPdf: "PDF’ni ochish",
+    back: "Til tanlashga qaytish",
+    options: [
+      { code: "UZ", lang: "uz", label: "O'zbekcha", note: "PDF · 1 sahifa" },
+      { code: "RU", lang: "ru", label: "Русский", note: "PDF · 1 sahifa" },
+      { code: "EN", lang: "en", label: "English", note: "PDF · 1 sahifa" },
+    ],
+  },
+  resumePage: {
+    title: "Resume",
+    download: "PDF sifatida yuklab olish",
+    back: "Portfolioga qaytish",
+    loading: "Rezyume yuklanmoqda…",
+    error: "Rezyumeni ko‘rsatib bo‘lmadi. Yuqoridagi tugma orqali PDF faylini yuklab olishingiz mumkin.",
+  },
+};
+
+export default uz;

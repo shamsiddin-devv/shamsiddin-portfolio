@@ -1,0 +1,12 @@
+.resume-sheet.pdfViewer {
+  --page-margin: 0 auto;
+  --page-border: 0 solid transparent;
+  width: 100%;
+  max-width: 860px;
+  margin-inline: auto;
+  padding: 0;
+}
+
+.resume-sheet.pdfViewer .page {
+  box-shadow: 0 0 0 1px oklch(var(--background-200));
+}
